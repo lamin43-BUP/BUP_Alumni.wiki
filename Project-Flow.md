@@ -7,6 +7,7 @@
 4. Anika Tasnim Mrittika (2254901115) 
 
 
+
 ### 2. Overview of the Project: 
 
 The BUP Alumni platform is a web-based system designed to enhance networking, resource sharing, and community engagement among alumni and current students of Bangladesh University of Professionals (BUP). It creates a centralized digital hub where users can stay connected, access valuable services, and strengthen professional as well as personal bonds within the BUP community. The platform bridges the gap between alumni and students by providing opportunities for mentorship, career guidance, and collaborative growth.
@@ -14,6 +15,8 @@ The BUP Alumni platform is a web-based system designed to enhance networking, re
 Story/Goal: The platform enables alumni and students to connect, participate in mentorship programs, attend virtual events, access blood bank services, and communicate via live chat.
 
 Target Platform: Web application, responsive across desktop, tablet, and mobile.
+
+
 
 
 
