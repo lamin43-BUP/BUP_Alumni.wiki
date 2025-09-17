@@ -1,6 +1,6 @@
 # Project Title: BUP Alumni 
 
-### ** Team Members:**
+### Team Members:
 1. MD. Hasibul Islam Mitul (2254901031) 
 2. Samia Maliha Lamin (2254901043) 
 3. Ishrat Jahan Binti (2254901071) 
