@@ -50,7 +50,7 @@ Homepage → Signup → Login → Profile → Events → Mentorship → Blood Ba
 ### 4. User Interface
 
 Signup:
-![alt](images\sign-up.jpg)
+![alt](images/sign-up.jpg)
 
 
 Profile Page:
