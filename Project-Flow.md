@@ -14,7 +14,7 @@ The BUP Alumni platform is a web-based system designed to enhance networking, re
 
 Story/Goal: The platform enables alumni and students to connect, participate in mentorship programs, attend virtual events, access blood bank services, and communicate via live chat.
 
-Target Platform: Web application, responsive across desktop, tablet, and mobile.
+Target Platform: Web application, responsive across desktop, mobile and tablet.
 
 
 
