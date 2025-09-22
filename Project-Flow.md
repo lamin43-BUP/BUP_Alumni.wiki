@@ -44,7 +44,7 @@ Contact/About Pages – General project details and inquiry form.
 
 Basic Flow Example:
 Homepage → Signup → Login → Profile → Events → Mentorship → Blood Bank → Live Chat → Logout
-
+![alt](images/project flow.jpg)
 
 
 ### 4. User Interface
