@@ -62,6 +62,7 @@ Events Page:
 ![alt](images/Events.jpg)
 
 Mentorship for Alumni:
+
 ![alt](images/mentorship.jpg)
 
 Blood Bank:
