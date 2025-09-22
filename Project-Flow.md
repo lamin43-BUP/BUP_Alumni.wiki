@@ -61,13 +61,14 @@ Profile Page:
 Events Page:
 ![alt](images/Events.jpg)
 
+Mentorship for Alumni:
+![alt](images/mentorship.jpg)
 
 Blood Bank:
 
 
 
-Mentorship for Alumni:
-![alt](images/mentorship.jpg)
+
 
 ### 5. Usage
 
