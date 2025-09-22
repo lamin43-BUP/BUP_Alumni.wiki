@@ -58,7 +58,7 @@ Profile Page:
 
 
 Events Page:
-
+![alt](images/Events.jpg)
 
 
 Blood Bank:
