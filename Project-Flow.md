@@ -72,20 +72,58 @@ Blood Bank:
 
 
 ### 5. Usage
+User Login:
+When a user enters valid credentials on the login page, the system verifies them against the database. Upon success, the system creates a secure session cookie and redirects the user to their respective dashboard (alumni or student). If the credentials are invalid, an error message is displayed.
 
-Login/Signup: Users must log in to access their profile and services.
+User Registration:
+A new user fills in the signup form with their details and role (alumni/student). The system validates the input, hashes the password, and stores the data in the database. The user is then allowed to log in with their new credentials.
 
-Profile Management: Alumni and students can upload pictures, update details, and manage preferences.
+Profile Management:
+A logged-in user can update their profile details, including uploading a profile picture. The system saves the updated details to the database and validates file uploads to ensure correct format and size.
 
-Event Registration: Users can browse events and register directly.
+Event Registration:
+A user browsing events can view event details and register. The system records the registration in the database, ensuring no duplicate entries are created. The user sees a confirmation message.
 
-Mentorship: Alumni can mentor students via dedicated pages.
+Mentorship (Alumni):
+Alumni can create mentorship offers, which the system stores in the database. They can view, edit, or delete these offers, and manage student applications by approving or rejecting them. Session schedules are created and saved once an application is approved.
 
-Blood Bank: Provides donor availability for emergencies.
+Mentorship (Student):
+Students can view available mentorship offers and submit applications. The system records these applications and updates their status (pending/approved/rejected) once the alumnus makes a decision.
 
-Live Chat: Alumni and students can interact via messaging.
+Blood Bank:
+Donors can register their availability, and the system stores their details in the database. Other users can search for donors by blood type. Contact information is displayed only for logged-in users.
 
 
 
 ### 6. Assets
+The platform requires the following assets to ensure proper branding and user experience:
 
+Logos and Icons:
+
+University logo (header/footer).
+
+Navigation icons (home, profile, events, mentorship, chat).
+
+Action icons (edit, delete, approve, reject, register).
+
+Images:
+
+Background images for homepage and sections.
+
+Slider images for the homepage carousel.
+
+Profile picture uploads for users.
+
+Event-related images (banners, thumbnails).
+
+Fonts and Styling:
+
+Tailwind CSS classes for layout and design.
+
+Font Awesome for scalable vector icons.
+
+Other Media (Optional):
+
+Notification sounds for new chat messages (planned).
+
+Placeholder images for users without profile pictures.
