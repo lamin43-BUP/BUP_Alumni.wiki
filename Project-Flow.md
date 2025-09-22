@@ -98,32 +98,10 @@ Donors can register their availability, and the system stores their details in t
 ### 6. Assets
 The platform requires the following assets to ensure proper branding and user experience:
 
-Logos and Icons:
+Logos and Icons: University logo (header/footer). Navigation icons (home, profile, events, mentorship, chat). Action icons (edit, delete, approve, reject, register).
 
-University logo (header/footer).
+Images: Background images for homepage and sections. Slider images for the homepage carousel. Profile picture uploads for users. Event-related images (banners, thumbnails).
 
-Navigation icons (home, profile, events, mentorship, chat).
+Fonts and Styling: Tailwind CSS classes for layout and design. Font Awesome for scalable vector icons.
 
-Action icons (edit, delete, approve, reject, register).
-
-Images:
-
-Background images for homepage and sections.
-
-Slider images for the homepage carousel.
-
-Profile picture uploads for users.
-
-Event-related images (banners, thumbnails).
-
-Fonts and Styling:
-
-Tailwind CSS classes for layout and design.
-
-Font Awesome for scalable vector icons.
-
-Other Media (Optional):
-
-Notification sounds for new chat messages (planned).
-
-Placeholder images for users without profile pictures.
+Other Media (Optional): Notification sounds for new chat messages (planned). Placeholder images for users without profile pictures.
