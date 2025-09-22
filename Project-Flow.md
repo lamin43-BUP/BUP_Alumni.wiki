@@ -98,10 +98,10 @@ Donors can register their availability, and the system stores their details in t
 ### 6. Assets
 The platform requires the following assets to ensure proper branding and user experience:
 
-Logos and Icons: University logo (header/footer). Navigation icons (home, profile, events, mentorship, chat). Action icons (edit, delete, approve, reject, register).
+Logos and Icons: University logo for header and footer to keep branding and this can be collected from BUP academic websites and Facebook pages. Navigation icons for home, profile, events, mentorship, blood bank, chat, and statistics. Action icons such as edit, delete, approve, reject, register, and upload.
 
-Images: Background images for homepage and sections. Slider images for the homepage carousel. Profile picture uploads for users. Event-related images (banners, thumbnails).
+Images: Homepage slider and banner images to show alumni and campus activities. Background images for mentorship, blood bank, chat, and other sections. Event-related posters and thumbnails for announcements. Profile picture uploads for users, with default placeholders when no photo is given.
 
-Fonts and Styling: Tailwind CSS classes for layout and design. Font Awesome for scalable vector icons.
+Fonts and Styling: Google Fonts for clean and simple text. Tailwind CSS classes for layout, spacing, and responsive design. Font Awesome icons for a uniform look across the platform.
 
-Other Media (Optional): Notification sounds for new chat messages (planned). Placeholder images for users without profile pictures.
+Other Media: Notification sounds for alerts. Placeholder avatars for profiles and simple visuals to keep the design complete.
