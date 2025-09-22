@@ -55,7 +55,7 @@ Signup:
 
 Profile Page:
 
-![alt](images/profile.jpg)
+
 
 
 Events Page:
