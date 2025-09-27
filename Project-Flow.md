@@ -65,7 +65,7 @@ Mentorship for Alumni:
 
 ![alt](images/mentorship.jpg)
 
-Blood Bank:
+
 
 
 
