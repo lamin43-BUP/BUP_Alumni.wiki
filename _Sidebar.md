@@ -6,9 +6,6 @@
 ### 1. SRS  
 [![Take a Look Now](https://img.shields.io/badge/Take%20a%20Look-Now-blueviolet?style=for-the-badge&logo=gitbook)](SRS)
 
-Coding Standard  
-[![Take a Look Now](https://img.shields.io/badge/Take%20a%20Look-Now-purple?style=for-the-badge&logo=markdown)](Coding-Standard)
-
 ---
 
 ### 2. Documentation Tool  
