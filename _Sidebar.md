@@ -15,7 +15,7 @@
 ---
 
 ### 3. Coding Standard  
-[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/SRS/SRS.pdf)
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/coding standard.pdf)
 ---
 
 ### 4. Meeting Minutes-1  
