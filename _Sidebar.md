@@ -19,7 +19,8 @@
 ---
 
 ### 4. Meeting Minutes-1  
-[![_Open_](https://img.shields.io/badge/-Open-1E90FF?style=for-the-badge&logo=googledocs&logoColor=white)](Meeting-Minutes)
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Minutes-1.pdf)
+
 
 ---
 
