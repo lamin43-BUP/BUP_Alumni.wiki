@@ -2,8 +2,10 @@
 
 ---
 
-### 1. SRS  
-[![_Open_](https://img.shields.io/badge/-Open-1E90FF?style=for-the-badge&logo=gitbook&logoColor=white)](SRS)
+# 📘 SRS
+
+[![OPEN](https://img.shields.io/badge/OPEN-Click_Here-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/SRS/SRS.pdf)
+
 
 ---
 
