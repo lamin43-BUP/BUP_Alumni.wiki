@@ -10,7 +10,7 @@
 ---
 
 ### 2. Documentation Tool  
-[![_Open_](https://img.shields.io/badge/-Open-1E90FF?style=for-the-badge&logo=readthedocs&logoColor=white)](Sphinx-Documentation-Tool)
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Documentation_Tool.pdf)
 
 ---
 
