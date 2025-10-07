@@ -29,4 +29,4 @@
 ---
 
 ### 6. Meeting Agenda-2  
-[![_Open_](https://img.shields.io/badge/-Open-1E90FF?style=for-the-badge&logo=googledocs&logoColor=white)](Meeting-Agenda)
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Agenda_2.pdf)
