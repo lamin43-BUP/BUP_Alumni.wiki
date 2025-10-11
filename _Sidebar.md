@@ -31,3 +31,7 @@
 
 ### 6. Meeting Agenda-2  
 [![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Agenda_2.pdf)
+
+
+### 6. Meeting Minutes-3
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Minutes-3.pdf)
