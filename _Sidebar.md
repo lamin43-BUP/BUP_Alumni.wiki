@@ -41,3 +41,14 @@
 
 ### 8. Meeting Minutes-4
 [![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Minutes-4.pdf)
+
+---
+
+### 9. Unit Testing
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Unit testing.pdf)
+
+---
+
+### 10. Integration Testing
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Integration_Testing.pdf)
+
