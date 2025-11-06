@@ -57,3 +57,10 @@
 ### 11. Architectural Pattern
 [![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Architectural_Pattern.pdf)
 
+---
+
+### 11. Extended use case diagram
+[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/extended_usecase.jpg)
+
+
+
