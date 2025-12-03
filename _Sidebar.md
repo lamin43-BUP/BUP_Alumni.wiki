@@ -104,7 +104,7 @@
 <div style="margin-bottom:20px; text-align:center;">
   <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">12. Extended use case diagram</h2>
   <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/extended_usecase.jpg" target="_blank">
-    <img src="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Take_a_look_now.png" >
+    <img src="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Take_a_look_now.png" 
          alt="Take a Look" width="180" style="border-radius:8px; margin-top:5px;">
   </a>
 </div>
