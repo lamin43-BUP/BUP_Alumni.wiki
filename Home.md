@@ -1,13 +1,6 @@
 # BUP Alumni Networking Platform
 
-Welcome to the official documentation portal for the **BUP Alumni Networking Platform** — a secure, modern, and community-driven web system designed to connect the alumni and students of **Bangladesh University of Professionals (BUP)**.
-
-This platform strengthens lifelong connections through networking, mentorship, events, and community services.
-
----
-
-## Platform Vision
-To create a unified digital ecosystem where students gain guidance from alumni, alumni stay connected with the university, and the entire BUP community works together for professional and social impact.
+Welcome to the official documentation portal for the **BUP Alumni Networking Platform**, a secure, modern, and community-driven web-based system developed to strengthen the connection between the alumni and students of **Bangladesh University of Professionals (BUP)**. This platform is designed to serve as a centralized digital hub where students can seek mentorship, alumni can share professional guidance, and the entire BUP community can engage through networking, event participation, and social responsibility activities such as blood donation services. The system aims to ensure verified user access, structured interaction, and long-term community sustainability through technology.
 
 ---
 
