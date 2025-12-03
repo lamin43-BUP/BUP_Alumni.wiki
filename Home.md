@@ -43,19 +43,6 @@ To create a unified digital ecosystem where students gain guidance from alumni, 
 
 ---
 
-## Key Documentation
-
-- [Software Requirements Specification (SRS)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/SRS.pdf)
-- [Documentation Tool](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Documentatio_Tool.pdf)
-- [Coding Standard](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/coding_standard.pdf)
-- [Unit Testing](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Unit_Testing.pdf)
-- [Integration Testing](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Integration_Tasting.pdf)
-- [Architectural Pattern](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Architectural_Pattern.pdf)
-- [Extended Use Case Diagram](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/extended_usecase.jpg)
-- [Database Schema Diagram](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/database_schema.drawio.png)
-
----
-
 ## Development Team
 - Md. Hasibul Islam Mitul (2254901031)  
 - Samia Maliha Lamin (2254901043)  
