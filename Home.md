@@ -42,8 +42,3 @@ Welcome to the official documentation portal for the **BUP Alumni Networking Pla
 - Ishrat Jahan Binti (2254901071)  
 - Anika Tasnim Mrittika (2254901115)  
 
----
-
-## Project Supervision
-- Dr. Md. Musfique Anwar  
-- Md. Sazzadul Islam Prottasha  
