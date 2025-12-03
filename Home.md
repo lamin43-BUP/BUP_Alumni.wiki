@@ -21,13 +21,6 @@ To create a unified digital ecosystem where students gain guidance from alumni, 
 
 ---
 
-## Target Users
-- BUP Students  
-- BUP Alumni  
-- System Administrators (Future Scope)  
-
----
-
 ## Technology Stack
 | Layer | Technology |
 |--------|------------|
@@ -63,21 +56,6 @@ To create a unified digital ecosystem where students gain guidance from alumni, 
 
 ---
 
-## Future Enhancements
-- Admin Dashboard  
-- Mobile Application  
-- Event Payment System  
-- Real-time Chat System  
-
----
-
-## Version Information
-- Current Version: v1.0  
-- Release Date: October 2025  
-- Development Status: Academic Project  
-
----
-
 ## Development Team
 - Md. Hasibul Islam Mitul (2254901031)  
 - Samia Maliha Lamin (2254901043)  
@@ -89,8 +67,3 @@ To create a unified digital ecosystem where students gain guidance from alumni, 
 ## Project Supervision
 - Dr. Md. Musfique Anwar  
 - Md. Sazzadul Islam Prottasha  
-
----
-
-## License and Academic Use
-This project is developed strictly for academic purposes under the supervision of BUP faculty. Commercial use is not permitted without authorization.
