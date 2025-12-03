@@ -1,8 +1,10 @@
-# 1st Meeting Minutes:
-[View pdf](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Data/1st_Meeting_Minutes.pdf)
+# Meeting Updates
 
-# 2nd Meeting Agenda:
-[View pdf](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Data/2nd_Meeting_Agenda.pdf)
+## 1st Meeting Minutes
+[View PDF](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Meeting_Minutes-1.pdf)
 
-# 2nd Meeting Minutes:
-[View pdf](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Data/2nd_Meeting_Minutes.pdf)
+## 2nd Meeting Agenda
+[View PDF](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Meeting_Agenda_2.pdf)
+
+## 2nd Meeting Minutes  
+[View PDF](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Meeting_Minutes-2.pdf)
