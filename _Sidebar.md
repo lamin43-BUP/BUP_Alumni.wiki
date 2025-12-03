@@ -92,12 +92,13 @@
 
 
 <div style="margin-bottom:20px; text-align:center;">
-  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">11. Architectural Pattern/h2>
+  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">11. Architectural Pattern</h2>
   <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Architectural_Pattern.pdf" target="_blank">
     <img src="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Take_a_look_now.png" 
          alt="Take a Look" width="180" style="border-radius:8px; margin-top:5px;">
   </a>
 </div>
+
 
 
 
@@ -108,7 +109,6 @@
          alt="Take a Look" width="180" style="border-radius:8px; margin-top:5px;">
   </a>
 </div>
-
                                                                                                                                                                     <div style="margin-bottom:20px; text-align:center;">
   <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">13.Databse Schema Diagram</h2>
   <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/database_schema.drawio.png" target="_blank">
