@@ -4,13 +4,11 @@ Welcome to the official documentation portal for the **BUP Alumni Networking Pla
 
 ---
 
-## Key Objectives
-- Establish structured alumni–student mentorship  
-- Enable secure alumni networking  
-- Support emergency blood donation services  
-- Manage verified student and alumni profiles  
-- Organize and participate in university events  
-- Ensure secure data handling and authentication  
+## Development Team
+- Md. Hasibul Islam Mitul (2254901031)  
+- Samia Maliha Lamin (2254901043)  
+- Ishrat Jahan Binti (2254901071)  
+- Anika Tasnim Mrittika (2254901115)  
 
 ---
 
@@ -32,13 +30,4 @@ Welcome to the official documentation portal for the **BUP Alumni Networking Pla
 - Alumni Directory  
 - Mentorship Management  
 - Blood Bank System  
-- Contact and Feedback System  
-
----
-
-## Development Team
-- Md. Hasibul Islam Mitul (2254901031)  
-- Samia Maliha Lamin (2254901043)  
-- Ishrat Jahan Binti (2254901071)  
-- Anika Tasnim Mrittika (2254901115)  
-
+- Contact and Feedback System 
