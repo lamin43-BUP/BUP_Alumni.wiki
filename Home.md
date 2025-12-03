@@ -15,7 +15,7 @@ Welcome to the official documentation portal for the **BUP Alumni Networking Pla
 ## Technology Stack
 | Layer | Technology |
 |--------|------------|
-| Frontend | HTML, Tailwind CSS, JavaScript |
+| Frontend | HTML, CSS, JavaScript |
 | Backend | Node.js, Express.js |
 | Database | MySQL |
 | API Services | Formspree |
