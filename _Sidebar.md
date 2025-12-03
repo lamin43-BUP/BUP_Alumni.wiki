@@ -62,10 +62,7 @@
   </a>
 </div>
 
----
 
-### 8. Meeting Minutes-4
-[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/Meeting_Minutes-4.pdf)
 <div style="margin-bottom:20px; text-align:center;">
   <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">8. Meeting Minutes-4</h2>
   <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Meeting_Minutes-4.pdf" target="_blank">
@@ -102,25 +99,19 @@
   </a>
 </div>
 
----
 
-### 12. Extended use case diagram
-[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/extended_usecase.jpg)
 
 <div style="margin-bottom:20px; text-align:center;">
-  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">2. Documentation Tool</h2>
-  <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Documentatio_Tool.pdf" target="_blank">
+  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">12. Extended use case diagram</h2>
+  <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/extended_usecase.jpg" target="_blank">
     <img src="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Take_a_look_now.png" 
          alt="Take a Look" width="180" style="border-radius:8px; margin-top:5px;">
   </a>
 </div>
 
----
-
-### 13.Databse Schema Diagram
-[![OPEN](https://img.shields.io/badge/OPEN-blue?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/lamin43-BUP/BUP_Alumni/blob/main/database_schema.drawio.png)                                                                                                                <div style="margin-bottom:20px; text-align:center;">
-  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">2. Documentation Tool</h2>
-  <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Documentatio_Tool.pdf" target="_blank">
+                                                                                                                                                                    <div style="margin-bottom:20px; text-align:center;">
+  <h2 style="margin:5px 0; font-size:16px; font-weight:bold;">13.Databse Schema Diagram</h2>
+  <a href="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/database_schema.drawio.png" target="_blank">
     <img src="https://github.com/lamin43-BUP/BUP_Alumni/blob/main/resources/Take_a_look_now.png" 
          alt="Take a Look" width="180" style="border-radius:8px; margin-top:5px;">
   </a>
